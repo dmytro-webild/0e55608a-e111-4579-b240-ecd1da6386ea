@@ -95,7 +95,7 @@ export default function AboutPage() {
           useInvertedBackground={false}
           mediaAnimation="slide-up"
           metricsAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/group-happy-business-colleagues-holding-hands-unity-after-successful-job-there-are-people-background_637285-177.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/group-happy-business-colleagues-holding-hands-unity-after-successful-job-there-are-people-background_637285-177.jpg?_wi=2"
           imageAlt="professional medical team clinic consultation"
         />
       </div>
@@ -113,7 +113,7 @@ export default function AboutPage() {
             {
               title: "Evidence-Based Protocols",
               description: "Each IV therapy protocol is designed using the latest medical research and international best practices. Our medical team continuously updates treatments based on emerging wellness science.",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg?_wi=4",
               imageAlt: "Energy Optimization IV therapy",
             },
             {
@@ -125,7 +125,7 @@ export default function AboutPage() {
             {
               title: "Premium Facility Experience",
               description: "Every visit to VitaTherapy is designed for comfort and relaxation. Our luxury facility features private treatment rooms, therapeutic ambiance, and concierge service for a truly premium wellness experience.",
-              imageSrc: "http://img.b2bpic.net/free-photo/electromagnetic-therapy-back-physiotherapist-doctor-uses-medical-equipment_169016-40224.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/electromagnetic-therapy-back-physiotherapist-doctor-uses-medical-equipment_169016-40224.jpg?_wi=3",
               imageAlt: "Athletic Recovery therapy",
             },
           ]}
