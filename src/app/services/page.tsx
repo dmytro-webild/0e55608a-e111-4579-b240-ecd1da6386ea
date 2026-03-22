@@ -99,7 +99,7 @@ export default function ServicesPage() {
               description:
                 "Revitalize with our premium energy protocol. Vitamin B complex, amino acids, and CoQ10 deliver sustained vitality and mental clarity for busy professionals. Perfect for executives, entrepreneurs, and high-performance individuals.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg",
+                "http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg?_wi=3",
               imageAlt: "Energy Optimization IV therapy",
             },
             {
@@ -107,7 +107,7 @@ export default function ServicesPage() {
               description:
                 "Fortify your immune system with high-dose vitamin C, zinc, and selenium. Preventative wellness designed for health-conscious individuals and travelers. Strengthen your body's natural defenses with medical-grade protocols.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/young-happy-female-athlete-stretching-while-exercising-her-living-room_637285-6240.jpg",
+                "http://img.b2bpic.net/free-photo/young-happy-female-athlete-stretching-while-exercising-her-living-room_637285-6240.jpg?_wi=2",
               imageAlt: "Immune Enhancement therapy",
             },
             {
@@ -115,7 +115,7 @@ export default function ServicesPage() {
               description:
                 "Accelerate recovery with specialized amino acid blends, electrolytes, and anti-inflammatory compounds. Perfect for athletes and fitness enthusiasts who demand peak performance and rapid recovery between training sessions.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/electromagnetic-therapy-back-physiotherapist-doctor-uses-medical-equipment_169016-40224.jpg",
+                "http://img.b2bpic.net/free-photo/electromagnetic-therapy-back-physiotherapist-doctor-uses-medical-equipment_169016-40224.jpg?_wi=2",
               imageAlt: "Athletic Recovery therapy",
             },
           ]}
