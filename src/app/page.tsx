@@ -136,7 +136,7 @@ export default function HomePage() {
           background={{ variant: "radial-gradient" }}
           useInvertedBackground={false}
           mediaAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg?_wi=1"
           imageAlt="VitaTherapy luxury wellness clinic"
         />
       </div>
@@ -194,7 +194,7 @@ export default function HomePage() {
               description:
                 "Revitalize with our premium energy protocol. Vitamin B complex, amino acids, and CoQ10 deliver sustained vitality and mental clarity for busy professionals.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg",
+                "http://img.b2bpic.net/free-photo/close-up-doctor-holding-syringe-vial_23-2149551123.jpg?_wi=2",
               imageAlt: "Energy Optimization IV therapy",
             },
             {
